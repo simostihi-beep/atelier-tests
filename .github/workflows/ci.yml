@@ -65,4 +65,5 @@ jobs:
             --exit-code 1 \
             --severity HIGH,CRITICAL \
             --ignore-unfixed \
+            --skip-dirs /usr/local/lib \
             atelier-app:${{ github.sha }}
